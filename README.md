@@ -49,7 +49,7 @@ When adding a new MCP server to this repo, create a new subdirectory and follow 
 
 ## License
 
-No license file is currently included. Treat the contents as "all rights reserved" until one is added.
+Released under the [MIT License](LICENSE) — free to use, modify, and redistribute, including for commercial purposes, as long as the copyright notice is preserved.
 
 ---
 
@@ -105,4 +105,4 @@ Când adaugi un server MCP nou în acest repo, creează un subdirector nou și r
 
 ## Licență
 
-Niciun fișier de licență nu este inclus momentan. Tratează conținutul ca „toate drepturile rezervate" până când se adaugă unul.
+Distribuit sub [Licența MIT](LICENSE) — poate fi folosit, modificat și redistribuit liber, inclusiv în scopuri comerciale, atât timp cât notița de copyright este păstrată.
